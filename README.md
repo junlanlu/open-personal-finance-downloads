@@ -13,5 +13,5 @@ Needs a Mac with Apple silicon, macOS 13 or newer.
 2. Drag **Open Personal Finance** to Applications.
 3. Open it from Applications.
 
-This preview is not yet notarized by Apple, so macOS may block it the first time. If you trust where the file came
-from, open **System Settings**, then **Privacy & Security**, and choose **Open Anyway** next to the app's name.
+The app is signed with a Developer ID and notarized by Apple. The first time, macOS asks you to confirm that you want
+to open an app downloaded from the internet: choose **Open**.
